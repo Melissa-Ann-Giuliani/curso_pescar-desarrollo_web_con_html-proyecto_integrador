@@ -56,10 +56,6 @@ p {
     font-size: 1.75em;
 }
 
-nav a {
-    text-transform: capitalize;
-}
-
 header h1 {
     font-weight: 700;
     font-size: 41px;
