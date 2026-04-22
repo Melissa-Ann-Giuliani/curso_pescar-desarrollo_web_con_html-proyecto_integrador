@@ -5,11 +5,10 @@
 }
 
 body {
-    color: #333;
+    font-family: 'Roboto', sans-serif;
     font-weight: 400;
     font-size: 90%;
-    /* font-size: 24px; */
-    font-family: 'Roboto', sans-serif;
+    background-color: #F2F2F2;
     margin: 0;
 }
 
@@ -17,43 +16,178 @@ img {
     width: 100%;
 }
 
-h1 strong,
-nav h1,
-footer h1 {
-    font-family: 'Coiny', cursive;
-    font-size: 7.33rem;
-}
-
-nav h1, 
-footer h1 {
-    font-size: 3.5rem;
-    margin: 0;
-}
-
-nav h1 {
-    margin-right: auto;
-}
-
-nav a,
-footer a {
-    margin-left: 20px;
-    color: #7A7A7A;
-    text-decoration: none;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
 nav {
     width: 100%;
     border-top: 2px solid rgb(252,238,33);
+}
+
+nav #nav-bar,
+footer div,
+main {
+    margin: 0 auto;
+    width: 90%;
+}
+
+.contenedor {
+    width: 100%;
+    border-bottom: 1px solid gray;
     padding: 20px;
 }
 
+section {
+    width: 50%;
+}
+
+h1 {
+    font-size: 4em;
+}
+
+h1, strong {
+    font-weight: 700;
+}
+
+h1 strong, nav h1, footer h1 {
+    font-family: 'Coiny', cursive;
+    font-size: 7.33em;
+}
+
+nav h1, footer h1 {
+    font-size: 3.5em;
+    margin: 0;
+}
+
+footer {
+    width: 100%;
+    background-color: rgb(252,238,33);
+}
+
+ol {
+    font-size: 2em;
+    font-weight: 400;
+    list-style-position: inside;
+}
+
+.item {
+    background-color: rgb(252,238,33);
+    font-weight: 700;
+    font-size: 2.75em;
+}
+
+h2 {
+    font-weight: 400;
+    font-size: 1.66em;
+    background-color: rgb(252, 238, 33);
+}
+
+form {
+    width: 50%;
+}
+
+input, 
+textarea {
+    border: 1px solid black;
+    width: 50%;
+    height: 40px;
+}
+
+input[type="reset"],
+button {
+    width: 25%;
+    background-color: black;
+    color: white;
+    height: 30px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+    margin-bottom: 0.5em;
+}
+
+h3 {
+    font-weight: 900;
+    font-size: 2.66em;
+}
+
+#links, nav h1 {
+    width: 33.33%;
+    margin: 0;
+}
+
+#networks p {
+    font-size: 2.08em;
+    color: #808080;
+    font-weight: 700;
+}
+
+label,
+textarea {
+    display: block;
+}
+
+label, 
+textarea {
+    font-size: 1.66em;
+    font-weight:700;
+}
+
+label span {
+    color: red;
+}
+
+#networks div {
+    width: 8.33%;
+}
+
+.contenedor img {
+    width: 50%;
+}
+
 p {
-    border: none;
     font-size: 1.75em;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+#links a {
+    text-transform: capitalize;
+}
+
+#links a:hover {
+    text-decoration: underline;
+}
+
+#networks img:hover {
+    filter: opacity(0.5);
+}
+
+#parrafo {
+    font-size: 2em;
+}
+
+h4 {
+    font-size: 3.14em;
+    text-transform: capitalize;
+}
+
+#enunciado {
+    font-weight: 700;
+    font-size: 4.25em;
+    background-color: black;
+    color: white;
+}
+
+
+
+/* 
+header {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin: auto;
 }
 
 header h1 {
@@ -82,19 +216,11 @@ h2 {
     font-weight: none;
 }
 
-aside img {
-    height: auto;
-    width: 50%;
-}
-
 header img {
     width: 70%;
-    margin-left: 30%;
 }
 
-footer,
 main,
-header,
 aside {
     width: 100%;
 }
@@ -114,16 +240,12 @@ h4 {
     background-color: black;
     line-height: 100px;
     padding: 10px;
-
 }
 
 footer h1 {
     font-size: 33px;
 }
 
-section {
-    width: 45%;
-}
 
 main {
     font-size: 21px;
@@ -138,8 +260,7 @@ ul {
 ol {
     font-size: 2em;
     font-weight: 400;
-    list-style-position: inside; /* buscar que significa esto */
-}
+    list-style-position: inside; 
 
 a img {
     height: 106px;
@@ -150,3 +271,46 @@ a img {
     width: 552px;
     height: auto;
 }
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+input,
+textarea {
+    width: 600px;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px 2px;
+    font-family: 'Roboto', sans-serif;
+}
+
+label {
+    margin-bottom: 4px;
+    font-weight: 900;
+}
+
+div .botones {
+    display: flex;
+    flex-direction: row;
+    width: 600px;
+    justify-content: space-between;
+}
+
+.botones button,
+.botones input {
+    width: 298px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+ */
