@@ -7,25 +7,94 @@
 body {
     font-family: 'Roboto', sans-serif;
     font-weight: 400;
-    font-size: 90%;
+    font-size: 24px;
     background-color: #F2F2F2;
     margin: 0;
 }
 
-img {
-    width: 100%;
+#top {
+    height: 12px;
+    background-color: rgb(252, 238, 33);
 }
+
+h1 strong,
+nav h1,
+footer h1 {
+    font-family: 'Coiny', cursive;
+}
+
+nav h1 {
+    margin-right: auto;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    
+}
+
+nav #links a {
+    text-transform: capitalize;
+}
+
+nav a:hover {
+    text-decoration: underline;
+} 
 
 nav {
-    width: 100%;
-    border-top: 2px solid rgb(252,238,33);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 20px;
 }
 
-nav #nav-bar,
-footer div,
-main {
-    margin: 0 auto;
-    width: 90%;
+nav, 
+header,
+main,
+footer div{
+    margin-inline: 60px;
+}
+
+header img,
+main img{
+    width: 50%;
+}
+
+
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    background-color: #F2F2F2;
+}
+
+.columns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.columns section {
+    width: 50%;
+}
+
+
+#networks img:hover {
+    filter: opacity(0.5);
+}
+
+
+footer {
+    width: 100%;
+    background-color: rgb(252, 238, 33);
+}
+
+/* 
+img {
+    width: 100%;
 }
 
 .contenedor {
@@ -44,21 +113,6 @@ h1 {
 
 h1, strong {
     font-weight: 700;
-}
-
-h1 strong, nav h1, footer h1 {
-    font-family: 'Coiny', cursive;
-    font-size: 7.33em;
-}
-
-nav h1, footer h1 {
-    font-size: 3.5em;
-    margin: 0;
-}
-
-footer {
-    width: 100%;
-    background-color: rgb(252,238,33);
 }
 
 ol {
@@ -147,21 +201,12 @@ p {
     font-size: 1.75em;
 }
 
-a {
-    color: black;
-    text-decoration: none;
-}
-
 #links a {
     text-transform: capitalize;
 }
 
 #links a:hover {
     text-decoration: underline;
-}
-
-#networks img:hover {
-    filter: opacity(0.5);
 }
 
 #parrafo {
@@ -178,139 +223,4 @@ h4 {
     font-size: 4.25em;
     background-color: black;
     color: white;
-}
-
-
-
-/* 
-header {
-    display: flex;
-    justify-content: space-around;
-    width: 100%;
-    margin: auto;
-}
-
-header h1 {
-    font-weight: 700;
-    font-size: 41px;
-}
-
-h1,
-h2,
-h3,
-h4 {
-    color: black;
-}
-
-h2,
-h3 {
-    font-size: 20px;
-    background-color: #FCEE21;
-}
-
-h3 {
-    font-size: 26px;
-}
-
-h2 {
-    font-weight: none;
-}
-
-header img {
-    width: 70%;
-}
-
-main,
-aside {
-    width: 100%;
-}
-
-footer {
-    height: 100px;
-    padding: 10px;
-    width: 100%;
-    background-color: #FCEE21;
-}
-
-h4 {
-    margin: 0;
-    font-size: 3.41em;
-    text-transform: uppercase;
-    color: white;
-    background-color: black;
-    line-height: 100px;
-    padding: 10px;
-}
-
-footer h1 {
-    font-size: 33px;
-}
-
-
-main {
-    font-size: 21px;
-    width: 90%;
-    margin: 0 auto;
-}
-
-ul {
-    list-style: none;
-}
-
-ol {
-    font-size: 2em;
-    font-weight: 400;
-    list-style-position: inside; 
-
-a img {
-    height: 106px;
-    width: auto;
-}
-
-#img-servicios img {
-    width: 552px;
-    height: auto;
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    align-items: left;
-}
-
-input,
-textarea {
-    width: 600px;
-    margin-bottom: 10px;
-}
-
-input {
-    padding: 10px 2px;
-    font-family: 'Roboto', sans-serif;
-}
-
-label {
-    margin-bottom: 4px;
-    font-weight: 900;
-}
-
-div .botones {
-    display: flex;
-    flex-direction: row;
-    width: 600px;
-    justify-content: space-between;
-}
-
-.botones button,
-.botones input {
-    width: 298px;
-    height: 40px;
-    background-color: black;
-    color: white;
-    font-size: 16px;
-    font-family: 'Roboto', sans-serif;
-    font-weight: 600;
-    cursor: pointer;
-}
-
- */
+} */

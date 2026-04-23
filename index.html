@@ -11,46 +11,52 @@
 </head>
 
 <body>
-    
+    <div id="top"></div>
     <nav>
-        <div id="nav-bar">
+        <div class="columns">
             <h1><a href="index.html">wwwapas</a></h1>
-            <!-- <img src="img/logo.png" alt="logo"> -->
-            <div id="links">
-                <a href="#servicios">Servicios</a>
-                <a href="#contacto">Contacto</a>
-                <a href="#login">Login</a>
-            </div>
+        </div>
+        <!-- <img src="img/logo.png" alt="logo"> -->
+        <div id="links">
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#login">Login</a>
         </div>
     </nav>
     
-    <header>
-        <h1>somos <strong>wwwapas</strong></h1>
-        <h2>Social media managers | creadoras de contenido</h2>
-        <p id="parrafo">Nos encargamos de construir, gestionar y administrar la comunidad online de tu marca, empresa o negocio
-            <strong>¡Creamos relaciones estables y duraderas con tus clientes!</strong>
-        </p>
-        <img src="img/foto.png" alt="foto-wapas">
+    <header class="columns">
+        <section id="presentation">
+            <h1>somos <strong class="big">wwwapas</strong></h1>
+            <h2>Social media managers | creadoras de contenido</h2>
+            <p id="parrafo">Nos encargamos de construir, gestionar y administrar la comunidad online de tu marca, empresa o negocio
+                <strong>¡Creamos relaciones estables y duraderas con tus clientes!</strong>
+            </p>
+        </section>
+        <section><img src="img/foto.png" alt="foto-wapas"></section>
     </header>
 
     <main>
-        <section class="contenedor">
-            <h3>¡Hola! Somos SOFI & JULIA,</h3>
-            <p>las social media managers, las creadoras de contenido, las copywriters, las generadoras de leads, las
-                diseñadoras, las estrategas en marketing digital, las potenciadoras de ventas, el posicionamiento de tu
-                marca <strong>¡Somos el complemento que necesitás para hacer crecer tu marca! ¡Somos wwwapas!</strong>
-            </p>
-            <h3>GESTIONAMOS TUS REDES SOCIALES</h3>
-            <p>La transformación digital no es solo para grandes compañías, todas las empresas deben emprenderla cuanto
-                antes y aquí es donde podemos asistirte. Armamos estrategias a medida para tu empresa, marca o producto
-                <strong>¡Aumentá tu presencia digital y generá nuevas ventas y contactos!</strong>
-            </p>
-        </section>
+        <div class="columns">
+            <section>
+                <h3>¡Hola! Somos SOFI & JULIA,</h3>
+                <p>las social media managers, las creadoras de contenido, las copywriters, las generadoras de leads, las
+                    diseñadoras, las estrategas en marketing digital, las potenciadoras de ventas, el posicionamiento de tu
+                    marca <strong>¡Somos el complemento que necesitás para hacer crecer tu marca! ¡Somos wwwapas!</strong>
+                </p>
+            </section>
+            <section>
+                <h3>GESTIONAMOS TUS REDES SOCIALES</h3>
+                <p>La transformación digital no es solo para grandes compañías, todas las empresas deben emprenderla cuanto
+                    antes y aquí es donde podemos asistirte. Armamos estrategias a medida para tu empresa, marca o producto
+                    <strong>¡Aumentá tu presencia digital y generá nuevas ventas y contactos!</strong>
+                </p>
+            </section>
+        </div>
 
-        <section id="contenedor">
-            <img src="img\img-servicios.png" alt="img-servicios">
+        <div class="columns">
+            <section><img src="img\img-servicios.png" alt="img-servicios"></section>
+            <section>
                 <h2>Servicios</h2>
-                <a id="servicios"></a>
                 <ol type="1">
                     <li>Análisis de perfil (Benchmarking)</li>
                     <li>Revisión y activación de canales</li>
@@ -60,28 +66,34 @@
                     <li>Diagramamos un calendario que se ajuste a los objetivos de la empresa</li>
                     <li class="item">Empezamos a comunicar!</li>
                 </ol>
-        </section>
+            </section>
+        </div>
 
-        <section class="contenedor">
-            <h4 id="enunciado"><span>¿Querés que nos</span><br> contactemos con vos?</h4>
-            <a id="contacto"></a>
-            <p class="enviar">Envianos tu consulta >></p>
+        <div class="columns" id="contact">
+            <section>
+                <h4 id="enunciado"><span>¿Querés que nos</span><br> contactemos con vos?</h4>
+                <!-- <a id="contact"></a> -->
+                <p class="enviar">Envianos tu consulta >></p>
+            </section>
         
 
-            <form action="php/codigo.php" method="post" enctype="multipart/form-data">
-                <label for="labelName">Nombre <span>*</span></label>
-                <input name="username" id="labelName" type="text" placeholder="Ana Beatriz Carmona" required>
-                <label for="emailName">Email principal y de referencia <span>*</span></label>
-                <input name="emailName" type="email" placeholder="abc@mimail.com" required>
-                <label for="message">Mensaje <span>*</span></label>
-                <textarea id="message" name="comments" required></textarea>
+            <section>
+                <form action="php/codigo.php" method="post" enctype="multipart/form-data">
+                    <label for="labelName">Nombre <span>*</span></label>
+                    <input name="username" id="labelName" type="text" placeholder="Ana Beatriz Carmona" required>
+                    <label for="emailName">Email principal y de referencia <span>*</span></label>
+                    <input name="emailName" type="email" placeholder="abc@mimail.com" required>
+                    <label for="message">Mensaje <span>*</span></label>
+                    <textarea id="message" name="comments" required cols="30" rows="10"></textarea>
+                    <columns>
+                        <button>Enviar consulta</button>
+                        <input type="reset" value="Borrar">
+                    </columns>
+                </form>
+            </section>
+        </div>
 
-                <button>Enviar consulta</button>
-                <input type="reset" value="Borrar">
-            </form>
-        </section>
-
-        <section id="networks" class="contenedor">
+        <aside class="columns" id="networks" >
             <div>
                 <p>redes <br> wwwapas</p>
             </div>
@@ -99,7 +111,7 @@
                 <a title="facebook educacion it" href="http://www.facebook.com" target="_blank"><img src="img/facebook-icon.png"
                         alt="facebook"></a>
             </div>
-        </section>
+        </aside>
     </main>
 
     <footer>
