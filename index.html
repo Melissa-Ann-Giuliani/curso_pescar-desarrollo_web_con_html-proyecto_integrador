@@ -13,9 +13,7 @@
 <body>
     <div id="top"></div>
     <nav>
-        <div class="columns">
-            <h1><a href="index.html">wwwapas</a></h1>
-        </div>
+        <h1><a href="index.html">wwwapas</a></h1>
         <!-- <img src="img/logo.png" alt="logo"> -->
         <div id="links">
             <a href="#servicios">Servicios</a>
@@ -56,7 +54,7 @@
         <div class="columns">
             <section><img src="img\img-servicios.png" alt="img-servicios"></section>
             <section>
-                <h2>Servicios</h2>
+                <h4 id="services">Servicios</h4>
                 <ol type="1">
                     <li>Análisis de perfil (Benchmarking)</li>
                     <li>Revisión y activación de canales</li>
@@ -70,10 +68,12 @@
         </div>
 
         <div class="columns" id="contact">
-            <section>
-                <h4 id="enunciado"><span>¿Querés que nos</span><br> contactemos con vos?</h4>
+            <section id="text">
+                <h5>¿Querés que nos<br> contactemos con vos?</h5>
                 <!-- <a id="contact"></a> -->
-                <p class="enviar">Envianos tu consulta >></p>
+                <div>
+                    <p>Envianos tu consulta >></p>
+                </div>
             </section>
         
 
@@ -85,10 +85,10 @@
                     <input name="emailName" type="email" placeholder="abc@mimail.com" required>
                     <label for="message">Mensaje <span>*</span></label>
                     <textarea id="message" name="comments" required cols="30" rows="10"></textarea>
-                    <columns>
-                        <button>Enviar consulta</button>
+                    <div class="buttons columns">
+                        <input type="submit" value="Enviar consulta">
                         <input type="reset" value="Borrar">
-                    </columns>
+                    </div>
                 </form>
             </section>
         </div>
@@ -115,10 +115,8 @@
     </main>
 
     <footer>
-        <div>
-            <h1><a href="index.html">wwwapas</a></h1>
-            <a href="mailto: wwwapas_sm@gmail.com">wwwapas_sm@gmail.com</a>
-        </div>
+        <h1>wwwapas</h1>
+        <a href="mailto: wwwapas_sm@gmail.com" id="mail">wwwapas_sm@gmail.com</a>
     </footer>
 </body>
 
