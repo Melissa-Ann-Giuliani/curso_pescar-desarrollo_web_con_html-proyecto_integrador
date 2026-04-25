@@ -1,4 +1,4 @@
-# curso_pescar-desarrollo_web_con_html-proyecto_integrador
+# Proyecto Integrador de Desarrollo Web con HTML de Curso Pescar
 El proyecto integrador de la primera materia de Curso Pescar: Desarrollo Web con HTML
 
 Debe ir cambiando a medida que avaces por los módulos
